@@ -3,7 +3,7 @@
 Java console tool that compares two text documents, measures how similar they are
 (Jaccard similarity for unique words and for 3-grams), finds copied phrases and writes a report.
 
-- Presentation: <https://docs.google.com/presentation/d/1WeZhBYr7TUlxTXT5BtGunszFv2H7_S49SMP8fiJ2L8A/edit?slide=id.p3#slide=id.p3>
+- Presentation: <https://docs.google.com/presentation/d/1WeZhBYr7TUlxTXT5BtGunszFv2H7_S49SMP8fiJ2L8A/edit?slide=id.p1#slide=id.p1>
 - Video demo: <ADD LINK HERE>
 
 ## 1. Overview
