@@ -1,0 +1,1 @@
+In modern programs, data structures organize data efficiently. Hash maps give fast lookup times for developers.

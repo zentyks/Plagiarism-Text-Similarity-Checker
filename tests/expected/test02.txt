@@ -1,0 +1,29 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: test02_a.txt (14 words)
+Document B: test02_b.txt (14 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   100.00% (13 / 13 unique words)
+3-Gram Phrase Similarity (Jaccard): 100.00% (12 / 12 phrases)
+Overall Risk Verdict:               HIGH SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "the quick brown"
+2. "quick brown fox"
+3. "brown fox jumps"
+4. "fox jumps over"
+5. "jumps over the"
+6. "over the lazy"
+7. "the lazy dog"
+8. "lazy dog it"
+9. "dog it was"
+10. "it was a"
+11. "was a sunny"
+12. "a sunny day"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- the (A: 2, B: 2)
+- quick (A: 1, B: 1)
+- brown (A: 1, B: 1)
+- fox (A: 1, B: 1)
+- jumps (A: 1, B: 1)

@@ -1,0 +1,25 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: test10_a.txt (14 words)
+Document B: test10_b.txt (14 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   69.23% (9 / 13 unique words)
+3-Gram Phrase Similarity (Jaccard): 50.00% (8 / 16 phrases)
+Overall Risk Verdict:               MODERATE SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "the cat sat"
+2. "cat sat on"
+3. "sat on the"
+4. "mat near the"
+5. "near the old"
+6. "the old door"
+7. "old door of"
+8. "door of the"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- the (A: 4, B: 4)
+- cat (A: 1, B: 1)
+- sat (A: 1, B: 1)
+- on (A: 1, B: 1)
+- mat (A: 1, B: 1)

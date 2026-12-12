@@ -1,0 +1,15 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: test04_a.txt (0 words)
+Document B: test04_b.txt (0 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   0.00% (0 / 0 unique words)
+3-Gram Phrase Similarity (Jaccard): 0.00% (0 / 0 phrases)
+Overall Risk Verdict:               LOW SIMILARITY
+Note: both documents are shorter than 3 words, so the verdict uses word similarity.
+
+--- MATCHED PHRASES (3-GRAMS) ---
+No matching phrases found.
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+No shared keywords.

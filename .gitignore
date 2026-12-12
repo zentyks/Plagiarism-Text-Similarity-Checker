@@ -1,0 +1,5 @@
+tests/actual/
+report_output.txt
+*.class
+.idea/
+out/

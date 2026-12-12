@@ -1,0 +1,23 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: test09_a.txt (8 words)
+Document B: test09_b.txt (8 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   100.00% (6 / 6 unique words)
+3-Gram Phrase Similarity (Jaccard): 100.00% (6 / 6 phrases)
+Overall Risk Verdict:               HIGH SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "hello world strings"
+2. "world strings are"
+3. "strings are fun"
+4. "are fun strings"
+5. "fun strings are"
+6. "strings are useful"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- strings (A: 2, B: 2)
+- are (A: 2, B: 2)
+- hello (A: 1, B: 1)
+- world (A: 1, B: 1)
+- fun (A: 1, B: 1)
