@@ -81,5 +81,10 @@ Expected output: `tests/expected/testNN.txt`. Real output is written to `tests/a
 
 ## 5. Screenshots
 
-<ADD SCREENSHOT: "Passed 12 of 12">
-<ADD SCREENSHOT: report for test01>
+<<img width="449" height="431" alt="image" src="https://github.com/user-attachments/assets/ae4ea8d7-04dd-46a9-b29e-b19de3af2779" />
+ "Passed 12 of 12">
+<<img width="766" height="737" alt="image" src="https://github.com/user-attachments/assets/07198389-0ebd-42ef-870e-a6f043133d14" />
+>
+<<img width="510" height="496" alt="image" src="https://github.com/user-attachments/assets/68f22559-949f-4973-ac6c-67df966761c8" />
+ >
+>
