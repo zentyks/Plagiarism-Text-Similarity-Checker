@@ -5,6 +5,7 @@ Java console tool that compares two text documents, measures how similar they ar
 
 - Presentation: <https://docs.google.com/presentation/d/1WeZhBYr7TUlxTXT5BtGunszFv2H7_S49SMP8fiJ2L8A/edit?slide=id.p1#slide=id.p1>
 - Video demo: <https://drive.google.com/file/d/1fYt_fGjQuyN3GZDDVpGiwyA7vmd3FBHI/view?usp=sharing>
+- Video demo: <https://youtu.be/mnBUAYJnMSE>
 
 ## 1. Overview
 
