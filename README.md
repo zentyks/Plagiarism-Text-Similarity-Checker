@@ -4,7 +4,7 @@ Java console tool that compares two text documents, measures how similar they ar
 (Jaccard similarity for unique words and for 3-grams), finds copied phrases and writes a report.
 
 - Presentation: <https://docs.google.com/presentation/d/1WeZhBYr7TUlxTXT5BtGunszFv2H7_S49SMP8fiJ2L8A/edit?slide=id.p1#slide=id.p1>
-- Video demo: <ADD LINK HERE>
+- Video demo: <https://drive.google.com/drive/quota>
 
 ## 1. Overview
 
